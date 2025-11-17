@@ -42,10 +42,6 @@
 ## **6. Tooling / Ecosystem Gaps**
 
 * Many upstream examples assume **x86_64**, not ARM:
-
-  * RAG sample code
-  * LoRA fine-tuning scripts
-  * NVIDIA sample notebooks (still built for Llama-3 on x86)
 * Forced to rebuild multiple AI tools for **aarch64**.
 
 ---
